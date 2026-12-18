@@ -1,7 +1,7 @@
 :root {
-  --bg: #fafafa;
-  --surface: #ffffff;
-  --border: #e5e5e5;
+  --bg: #F6F1E9;
+  --surface: #F6F1E9;
+  --border: #171717;
   --ink: #171717;
   --muted: #737373;
   --brand: #2563eb;
@@ -54,7 +54,7 @@ body {
 
 header {
   background: var(--surface);
-  border-bottom: 1px solid var(--border);
+  border-bottom: 3px solid var(--border);
   position: sticky;
   top: 0;
   z-index: 100;
@@ -114,6 +114,12 @@ main {
   margin-bottom: var(--space-4);
 }
 
+.opportunity-hero {
+
+  padding: 48px 32px;
+  border-radius: 8px;
+}
+
 .hero h1 {
   font-size: 36px;
   font-weight: 800;
@@ -127,6 +133,149 @@ main {
   color: var(--muted);
   max-width: 600px;
   margin-bottom: var(--space-6);
+}
+
+.hero-content-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero-text {
+  flex: 1.2;
+}
+
+.hero-text h1 {
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #000000;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+.hero-text h2 {
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: #171717;
+  margin-bottom: 12px;
+  font-family: inherit;
+}
+
+.hero-details-list {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin: 0;
+}
+
+.hero-details-list li {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #171717;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.hero-side-nav {
+  flex: 0.8;
+  background-color: #a3b19b; /* Sage green background matching the image */
+  padding: 40px 24px;
+  border-radius: 5px; /* Highly rounded corners */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 36px; /* Vertical spacing between links */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.hero-side-nav a {
+  font-size: 32px !important;
+  font-weight: 600;
+  color: #171717;
+  text-decoration: none;
+  letter-spacing: 0.05em;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.hero-image-container {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: 0 12px 30px rgba(23, 23, 23, 0.08);
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.hero-side-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: var(--space-6);
+  width: 100%;
+}
+
+.hero-side-nav a {
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.hero-side-nav a:hover {
+  color: var(--brand);
+}
+
+.project-showcase {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.project-showcase h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: var(--space-4);
+}
+
+
+.project-showcase p {
+  max-width: 760px;
+  color: var(--muted);
+  font-size: 18px;
+  margin: 0;
+}
+
+.projects-section .section-title {
+  justify-content: center;
+  text-align: center;
+}
+
+@media (min-width: 760px) {
+  .hero-content-wrapper {
+    grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.95fr);
+  }
+
+  .opportunity-hero .hero h1,
+  .opportunity-hero h1 {
+    font-size: 40px;
+  }
 }
 
 .btn-group {
@@ -407,5 +556,7 @@ footer {
 /* คัดลอกส่วนนี้ไปแทนที่หรือเพิ่มใน style.css */
 .next-page-section {
   margin-top: var(--space-6);
-  margin-bottom: 40px; /* 💡 ปรับเพิ่มระยะห่างด้านล่างตรงนี้ตามต้องการ (เช่น 80px ถึง 120px) */
+  margin-bottom: 40px;
+  justify-content: center;
+  text-align: center;
 }
